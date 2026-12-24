@@ -7,8 +7,6 @@
 .section-features-title {
 }
 .section-features-list {
-    padding: 0 15px;
-
     display: flex;
     gap: 24px;
 }
