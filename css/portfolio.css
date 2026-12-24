@@ -1,0 +1,22 @@
+.section-portfolio {
+}
+.section-portfolio-title {
+}
+.section-portfolio-list {
+}
+.section-portfolio-list-item {
+}
+.section-portfolio-list-picture {
+}
+.section-portfolio-list-project-name {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    color: #2e2f42;
+}
+.section-portfolio-list-project-type {
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
+}

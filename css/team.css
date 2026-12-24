@@ -1,0 +1,26 @@
+.section-team {
+    background: #f4f4fd;
+}
+.section-portfolio-title {
+}
+.section-team-list {
+}
+.section-team-list-item {
+    background: #fff;
+}
+.section-team-list-picture {
+}
+.section-team-list-name {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: #2e2f42;
+}
+.section-team-list-role {
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: #434455;
+}
