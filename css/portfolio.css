@@ -1,14 +1,36 @@
 .section-portfolio {
 }
+.section-portfolio .container {
+    margin: 120px 264px;
+}
 .section-portfolio-title {
+    margin-bottom: 72px;
 }
 .section-portfolio-list {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 24px;
+    row-gap: 48px;
 }
 .section-portfolio-list-item {
+    width: calc((100% - 24px * 2) / 3);
 }
+
 .section-portfolio-list-picture {
+    display: block;
+
+    max-width: 100%;
+    height: auto;
+}
+.section-portfolio-list-project-description {
+    padding: 32px 16px;
+
+    border: 1px solid #e7e9fc;
+    border-top: none;
 }
 .section-portfolio-list-project-name {
+    margin-bottom: 8px;
+    
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
