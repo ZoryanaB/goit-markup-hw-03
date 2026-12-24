@@ -7,7 +7,7 @@
     align-items: center;
 }
 .header .wordmark {
-    padding: 24px 0;
+    padding: 24px 0 24px 15px;
     margin-right: 76px;
 
     color: #2e2f42;
@@ -43,6 +43,9 @@
     gap: 40px;
 }
 .header-contacts-list-item {
+}
+.header-contacts-list-item:last-child {
+    padding-right: 15px;
 }
 .header-contacts-list-link {
     line-height: 1.5;
