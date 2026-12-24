@@ -1,16 +1,34 @@
 .section-team {
     background: #f4f4fd;
 }
-.section-portfolio-title {
+.section-team .container {
+    padding: 120px 141px;
+}
+.section-team-title {
+    margin-bottom: 72px;
 }
 .section-team-list {
+    padding: 0 15px;
+    display: flex;
+    gap: 24px;
 }
 .section-team-list-item {
+    width: calc((100% - 24px * 3) / 4);
+
+    border-radius: 0 0 4px 4px;
+
     background: #fff;
 }
 .section-team-list-picture {
+    max-width: 100%;
+    height: auto;
+}
+.section-team-name-n-role-wrapper {
+    padding: 32px 16px;
 }
 .section-team-list-name {
+    margin-bottom: 8px;
+    
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
