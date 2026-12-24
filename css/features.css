@@ -1,7 +1,8 @@
 .section-features {
 }
 .section-features .container {
-    margin: 120px auto;
+    padding-left: auto;
+    padding-right: auto;
 }
 .section-features-title {
 }

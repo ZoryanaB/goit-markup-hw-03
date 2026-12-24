@@ -2,7 +2,8 @@
     background: #f4f4fd;
 }
 .section-team .container {
-    padding: 120px 15px;
+    padding-left: 15px;
+    padding-right: 15px;
 }
 .section-team-title {
     margin-bottom: 72px;
@@ -20,8 +21,6 @@
     background: #fff;
 }
 .section-team-list-picture {
-    max-width: 100%;
-    height: auto;
 }
 .section-team-name-n-role-wrapper {
     padding: 32px 16px;

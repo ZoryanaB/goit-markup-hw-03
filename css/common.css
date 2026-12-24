@@ -33,6 +33,9 @@ address {
 }
 img {
     display: block; /* reset */
+    
+    max-width: 100%;
+    height: auto;
 }
 
 /* hide unnecessary h2 */
@@ -64,7 +67,9 @@ img {
 
 .section {
     max-width: 1440px;
+
     margin: 0 auto;
+    padding: 120px;
 }
 .container {
     max-width: 1158px;

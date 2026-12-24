@@ -1,12 +1,11 @@
 .section-portfolio {
 }
-.section-portfolio .container {
-    margin: 120px 264px;
-}
 .section-portfolio-title {
     margin-bottom: 72px;
 }
 .section-portfolio-list {
+    padding: 0 123px;
+
     display: flex;
     flex-wrap: wrap;
     column-gap: 24px;
@@ -17,10 +16,6 @@
 }
 
 .section-portfolio-list-picture {
-    display: block;
-
-    max-width: 100%;
-    height: auto;
 }
 .section-portfolio-list-project-description {
     padding: 32px 16px;
