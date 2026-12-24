@@ -1,4 +1,6 @@
 .section-team {
+    max-width: 100%;
+    
     background: #f4f4fd;
 }
 .section-team .container {
