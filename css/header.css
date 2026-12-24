@@ -1,7 +1,6 @@
 .header {
 }
-.header-container-wrapper {
-    max-width: 1158px;
+.header .container {
     margin: 0 141px;
 
     display: flex;
