@@ -4,8 +4,6 @@
     margin-bottom: 72px;
 }
 .section-portfolio-list {
-    padding: 0 123px;
-
     display: flex;
     flex-wrap: wrap;
     column-gap: 24px;
