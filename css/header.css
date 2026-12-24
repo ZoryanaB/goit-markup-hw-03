@@ -1,13 +1,27 @@
 .header {
 }
+.header-container-wrapper {
+    max-width: 1158px;
+    margin: 0 141px;
+
+    display: flex;
+    align-items: center;
+}
 .header .wordmark {
+    padding: 24px 0;
+    margin-right: 76px;
+
     color: #2e2f42;
 }
 .header-nav {
+    margin-right: auto;
 }
 .header-nav-list {
+    display: flex;
+    gap: 40px;
 }
 .header-nav-list-item {
+    padding: 24px 0;
 }
 .header-nav-list-link {
     font-weight: 500;
@@ -26,6 +40,8 @@
 .header-contacts {
 }
 .header-contacts-list {
+    display: flex;
+    gap: 40px;
 }
 .header-contacts-list-item {
 }
