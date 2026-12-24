@@ -66,6 +66,7 @@ img {
 }
 .container {
     max-width: 1440px;
+    margin: 0 auto;
 
     border: 1px solid red;
 }
@@ -79,14 +80,20 @@ img {
 }
 
 .btn {
+    display: flex;
 }
 .btn-primary {
+    margin: 0 auto;
+    padding: 16px 32px;
+
     font-weight: 500;
     line-height: 1.5;
     letter-spacing: 0.04em;
     color: #fff;
 
     background: #4d5ae5;
+
+    border-radius: 4px;
 }
 .btn-primary:hover,
 .btn-primary:focus {

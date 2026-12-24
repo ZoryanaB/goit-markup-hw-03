@@ -1,13 +1,11 @@
 .header {
 }
 .header .container {
-    margin: 0 141px;
-
     display: flex;
     align-items: center;
 }
 .header .wordmark {
-    padding: 24px 0 24px 15px;
+    padding: 24px 0 24px 156px;
     margin-right: 76px;
 
     color: #2e2f42;
@@ -45,7 +43,7 @@
 .header-contacts-list-item {
 }
 .header-contacts-list-item:last-child {
-    padding-right: 15px;
+    padding-right: 156px;
 }
 .header-contacts-list-link {
     line-height: 1.5;

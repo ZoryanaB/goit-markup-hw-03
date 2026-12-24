@@ -1,12 +1,12 @@
 .section-features {
 }
 .section-features .container {
-    margin: 120px 141px;
+    margin: 120px auto;
 }
 .section-features-title {
 }
 .section-features-list {
-    padding: 0 15px;
+    padding: 0 156px;
 
     display: flex;
     gap: 24px;
