@@ -101,6 +101,7 @@ img {
 
     background: #4d5ae5;
 
+    border: none; /* reset */
     border-radius: 4px;
 }
 .btn-primary:hover,
