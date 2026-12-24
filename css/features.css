@@ -1,12 +1,22 @@
 .section-features {
 }
+.section-features .container {
+    margin: 120px 141px;
+}
 .section-features-title {
 }
 .section-features-list {
+    padding: 0 15px;
+
+    display: flex;
+    gap: 24px;
 }
 .section-features-list-item {
+    width: calc((100% - 24px * 3) / 4)
 }
 .section-features-list-subtitle {
+    margin-bottom: 8px;
+
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
